@@ -1,6 +1,7 @@
 # 1: Ethical Business Plan
 
-## 1.A. Company Name 
+## 1.A. Company Name
+PlotPoint 
 
 ## 1.B. Long-Term Vision Statement
 
