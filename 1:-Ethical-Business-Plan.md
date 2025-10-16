@@ -45,13 +45,13 @@ Another ethical concern lies with commercial influence and conflicting interests
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
 -- | -- | -- | -- | --
 Users | Low | Mid | Mid | Mid
-PlotPoint | High | Mid | High | Mid
-Local businesses/tourist attractions | Mid | Low | High | Low
+Company | High | Mid | High | Mid
+Local businesses | Mid | Low | High | Low
 Government | Mid | Low | High | Low
 
 <ins>Users:</ins> The financial risks for users are low as they are not charged for using our kiosks. There is some privacy concern when using our kiosks due to data being stored on our servers. This one occurs after our partnered businesses send information regarding how many customers they received. While users are not recorded, this data can leave users exposed as it can show a trail of where users frequent. There is conflicting interest risk due to the diversity of users, as their searches vastly differ from one another. There is potential for violation of rights due to our kiosks not having an end user license agreement on the kiosk, but available via our website. Users may think they are recorded but there is only video tracking, which is also mentioned on our website. Not all users would be aware of these details.
 
-<ins>PlotPoint:</ins> The financial risks for the company are high due to us being reliant on partnerships for funding. If kiosks are disabled or go down due to hardware issues, we are responsible for fixing them. The company faces some privacy risk as all data stored in our servers could be breached, causing mistrust from users and/or business partners. There is a lot at stake regarding conflicting interests due to us having to balance what users see on our kiosks. Businesses want their advertisements to be seen as often as possible but we have to make sure that it is non-intrusive to users as well. The company has some violation of rights risk due to us having to protect user privacy. Other stakeholders may be at risk if our kiosks are poorly designed.
+<ins>Company:</ins> The financial risks for the company are high due to us being reliant on partnerships for funding. If kiosks are disabled or go down due to hardware issues, we are responsible for fixing them. The company faces some privacy risk as all data stored in our servers could be breached, causing mistrust from users and/or business partners. There is a lot at stake regarding conflicting interests due to us having to balance what users see on our kiosks. Businesses want their advertisements to be seen as often as possible but we have to make sure that it is non-intrusive to users as well. The company has some violation of rights risk due to us having to protect user privacy. Other stakeholders may be at risk if our kiosks are poorly designed.
 
 <ins>Local businesses:</ins> Local businesses that invest in kiosks have some risk but the return can be good. This depends on users seeing the advertisements. Privacy risks for these businesses are low due to us directing users to them and not recording that information. The issue lies in looking at trend data where repeated visits can lead to potential risk. Conflicting interests can be high due to us, the company, making sure that our kiosks show a neutral amount of information, whereas businesses would prefer their advertisements to be as present as possible. Violation of rights is low due to our agreed upon contract. Both parties will uphold their responsibilities, thus ensuring equality.
 
@@ -79,7 +79,7 @@ As kiosks become a more and more popular form of services, there have been many 
 Stakeholders | Financial risk | Privacy risk | Conflicting interest risk | Violation of rights
 -- | -- | -- | -- | --
 Customer: Users | low | low | low | mid
-Company: PlotPoint | high | low | high | mid
+Company | high | low | high | mid
 Local businesses | mid | low | high | none
 
 Users: The users would ultimately have little to no risk, they would not have to pay for anything at the kiosks, no information needed from the user to utilize the kiosks, the location the user wishes to look up is completely up to them as PlotPoint will only ever give recommendations, and the only violation that could occur is if the company decided to change this in the future and later request for an email or an account to properly look things up, that or if the kiosks would record users though their process but besides a sensor system- something like that is completely unnecessary.</span></p><p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Company/PlotPoint: Naturally, the success of the kiosks will either mean the funding used to start the startup will have been worth it or gone to waste, and if the company cannot find funding or if the company proves to be unpopular, the kiosks will have to close. The information provided to users is easy to find on any other device, be it google or apple maps. One of the biggest concerns is the idea of the kiosks becoming used by a certain income based group. One of the major concerns when starting this project is being able to help the homeless access shelter and resources needed, especially during desperate times like cold nights or scorching temperatures or locating food pantries, so if we are recommended by the government or other companies to remove the feature to seem &ldquo;nicer&rdquo; than it would be a conflicting interest risk. PlotPoints only responsibility is to provide users with their desired locations, however we must still make sure the design of the kiosks make it accessible and welcoming to anyone of any background.</span></p><p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Local businesses: If local businesses decide to invest into PlotPoint, they may be able to bring up sales through recommendations on the kiosks pages, however if it does not work out then the money will have been lost and wasted. Local businesses would not have any privacy concerns as they would not be giving any personal information away in any capacity. As mentioned in the company's conflicting interest risk, a company may ask PlotPoint to push recommendations out to users, this may prevent users looking for other things, like the homeless looking for shelters nearby- which would be a conflicting interest between the company and the businesses. The businesses would not have any data leaked as they would just be investing through funds.
@@ -137,10 +137,12 @@ When it comes to some companies. We could operate with groups or associations li
 
 
 ### 1.C.4.3 OKR 4 Ethical Impact/Issue
-Table
-             User |Low|Mid|Low|Low|
-Plotpoint/company |High|mid|Low|Low|
- Local businesses |low|low|low|low|
+Ethical Risk Table
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
+-- | -- | -- | -- | --
+User | Low | Mid | Low | Low
+Company | High | Mid | Low | Low
+Local businesses | Low | Low | Low | Low
 
 User stakeHold: In terms of accessibility we assure the users there will be no costs. Privacy could be a problem with how you are entering your information into a piece of technology for public use but if something goes wrong it will not be because of our technology specifically but because of overall internet problems. From the users perspective I could see no reason why there would be a conflict of interest between the parties, it would just be a smooth interaction where everyone is satisfied and none else would have any reason to hurt our users. And finally, for Violation of rights there would be none and and we would just be another way for the user to get to their destinations as smoothie as possible.
 
