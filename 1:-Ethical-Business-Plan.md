@@ -13,8 +13,13 @@ The goal of PlotPoint is to make navigation more universally accessible, regardl
 The idea for PlotPoint came from recognizing that not everywhere in the world has access to smartphones or internet. Many apps out there rely on having a working phone or reliable internet. This idea came from discussions about how technology is not readily available everywhere. We here at PlotPoint wanted to bridge accessible digital technology with public service infrastructure.
 
 ### 1.B.3. Purpose/Values/Mission:
+The purpose for PlotPoint's kiosks is to make navigation accessible to everyone, regardless of access. With the technology that the kiosks possess, inclusivity and equality are values we considered with our touch-screen and speech recognition features. Our mission is to support those without access to cellular devices or the internet by offering a tool that they can use. Tourists unfamiliar with the area can see potential points of interest and unhoused individuals can locate resources like shelters or food pantry. We wish to serve as a public good while balancing technology with social responsibility.
 
 ### 1.B.4 Key Questions:
+Some key questions that come to mind for us here at PlotPoint:
+* How can we maximize impact for unhoused individuals and vulnerable populations?
+* How do we ensure booths respect privacy while ensuring accurate information to users?
+* How can we innovate and improve without straying away from our mission of inclusivity and community service?
 
 ## 1.C. Strategy with Ethical Impacts and Ethical Safeguards:
 
