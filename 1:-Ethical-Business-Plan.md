@@ -130,9 +130,25 @@ Following similar practices found in [3] which handles more sensitive data link 
 
 
 ### 1.C.4.1 OKR 4 Objective and Key Result
-
+Summary of overall group Goal: Named Plot point Booth like Locations that are placed in certain areas that help people find their desired location, or help tourists navigate areas they are unfamiliar with.   
+ 
 ### 1.C.4.2 OKR 4 Metric with Experiment
+A way that we can increase accessibility and expand our reach is by giving different language options so more people feel included when participating in using the Navigation booth. A Proposal is to get 5 to 10 of the most popular languages depending on the area or the city that the booth is in, so people in the area are likely to be able to use the program. For example in New York we could implement English, Spanish, Chinese, Russian, French and Bengali. And this could change for all the cities in the world for accessibility. Another thing, in some rare situations if things need to change we can also to review or take feedback for more language options in that front too like for an example, the New York example that I brought up was done on 2021 and you never know what might change and what new communities or overall groups of people may need to feel represented.
+
+When it comes to some companies. We could operate with groups or associations like google translate or duolingo for help on implementing the languages and just overall making collecting data feel as smooth as  possible. 
+
 
 ### 1.C.4.3 OKR 4 Ethical Impact/Issue
+Table
+             User |Low|Mid|Low|Low|
+Plotpoint/company |High|mid|Low|Low|
+ Local businesses |low|low|low|low|
+
+User stakeHold: In terms of accessibility we assure the users there will be no costs. Privacy could be a problem with how you are entering your information into a piece of technology for public use but if something goes wrong it will not be because of our technology specifically but because of overall internet problems. From the users perspective I could see no reason why there would be a conflict of interest between the parties, it would just be a smooth interaction where everyone is satisfied and none else would have any reason to hurt our users. And finally, for Violation of rights there would be none and and we would just be another way for the user to get to their destinations as smoothie as possible.
+
+Plotpoint/company Stake: The financial risk for us would be high of course because of how this is our company but this is a non profit. Also investing research into finding the optimal languages or translators for every user depending on the area and what languages they speak would be a big cost. Privacy risk would be Medium for the most part because people would admittedly be giving their information to us so then we could give them the most optimal path to their destination. For Conflicting risk, I realize that from a realistic perspective people would be worried about their info being in some way being taken from them or sold but I like to believe that would not happen and our company would have a confident interaction. And again I think that there would be no violation of rights on our part. 
+
+Local Business: Local Businesses that hopefully get affected by the tourism that the Navigation would bring would be an overall positive with little net negative but to be specific, because of the accessibility factor of bringing multiple languages to the system even more people, local owners and workers who don’t speak the language should win in this factor. The financial risk for local business is low it almost only a net positive for them, also no privacy risk either, it is only a net positive with what is happening and the only kind exposure their getting is positive exposure, then again there is conflicting interests, I said that this was also low because in this situation we have interests for what we want out of navigators of our app but they end up helping everyone, it helps us with them using our app in the first place then it help them (Local business) with potential locations or potential stops to locations. And finally, I don't see any egregious possibility that there is a violation of rights.  
 
 ### 1.C.4.4 OKR 4 Ethical Safeguards
+In the context of communication we can hire people who know the languages to do tech support or to do on-call stuff and the cherry on top is  depending on the city we could take to make sure to always hire people who live there and know what they are talking about. We want to make sure that when someone uses our navigation program that they know what they are doing, and we do not want to run into a situation where someone is doing customer service but the person assigned to help them have no idea what they are talking about and they live in a another part of the world of city. Building on that We would really hope that even down to street area and curtain code areas that we would be able to to appeal to anyone.
