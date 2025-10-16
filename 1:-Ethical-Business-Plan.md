@@ -40,6 +40,8 @@ The next ethical concern lies with biased data. From [2], kiosks from this study
 
 Another ethical concern lies with commercial influence and conflicting interests. Again from [3], some items were shown over others. If some sponsors are being shown over other businesses that users are looking for, that leads to a concern where information neutrality is favoring the businesses that are funding for it. From [4], public systems succeed when they are transparent and have equitable access. Because funding comes from local businesses, there comes a risk that each sponsor may influence the kiosk to where it prioritizes that business. Kiosks are generally in places near public transportation, so government and business interests may conflict.
 
+**<ins>Expected Ethical Impact Risk Table</ins>**
+
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
 -- | -- | -- | -- | --
 Users | Low | Mid | Mid | Mid
